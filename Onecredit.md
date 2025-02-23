@@ -1,3 +1,4 @@
+# DAY 1:
 # 1.Git Installation
 ![image](https://github.com/user-attachments/assets/f3413959-586f-4a23-8707-a73f74eec65a)
 # 2.Docker Installation
