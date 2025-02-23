@@ -8,8 +8,10 @@
 ![image](https://github.com/user-attachments/assets/88652979-7066-43b0-a9b5-a1c1c73a5fa1)
 **step 2:** create a text file
 [22it032.txt](https://github.com/user-attachments/files/18928767/22it032.txt)
-**step 3:**
+**step 3:**Add user name & user email: 
 ![image](https://github.com/user-attachments/assets/8879552d-70b2-4fdc-8706-283cb83ac9ed)
+**step 4:**git commit-m "Added 22it032.txt"
+![image](https://github.com/user-attachments/assets/ac5aeec6-58b6-4b17-842e-bc4bfc450552)
 
 
 
