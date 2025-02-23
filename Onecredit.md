@@ -12,6 +12,9 @@
 ![image](https://github.com/user-attachments/assets/8879552d-70b2-4fdc-8706-283cb83ac9ed)
 **step 4:**git commit-m "Added 22it032.txt"
 ![image](https://github.com/user-attachments/assets/ac5aeec6-58b6-4b17-842e-bc4bfc450552)
+**step 5:**git log
+![image](https://github.com/user-attachments/assets/b218171b-9550-47d8-a4b4-e416e5879323)
+
 
 
 
