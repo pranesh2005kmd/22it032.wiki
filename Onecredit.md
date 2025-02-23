@@ -17,6 +17,8 @@
 ![image](https://github.com/user-attachments/assets/b218171b-9550-47d8-a4b4-e416e5879323)
 **step 6:**cmd to push the 22it032.txt file
 ![image](https://github.com/user-attachments/assets/85338b4a-7928-4b93-8bcf-d09a3f488711)
+**step 7:**Display
+![image](https://github.com/user-attachments/assets/8c6f12b7-fd92-4877-829a-c6e3d73d163e)
 
 
 
