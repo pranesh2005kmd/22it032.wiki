@@ -42,6 +42,10 @@ local host:32
 ![image](https://github.com/user-attachments/assets/bc687a42-5c36-4e13-a187-e8d91c94630d)
 18.docker logout
 ![image](https://github.com/user-attachments/assets/57e6f1a5-9842-4836-98cc-847468cae832)
+19.
+![image](https://github.com/user-attachments/assets/d15ac770-fda3-452a-abde-d973bc398193)
+![image](https://github.com/user-attachments/assets/7e5ae16f-b4d4-4f19-9b8f-47348a3ad4c0)
+
 
 
 
