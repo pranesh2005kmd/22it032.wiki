@@ -22,6 +22,9 @@
 9.docker rm [container ID]
 10.docker pull docker/getting-started
 ![image](https://github.com/user-attachments/assets/793a7beb-615b-48ff-8dbb-5ad4901383b5)
+11.docker images
+![image](https://github.com/user-attachments/assets/6e34f818-245d-46bd-bf03-b2e01b2e2dd5)
+
 
 
 
