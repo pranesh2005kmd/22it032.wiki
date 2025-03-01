@@ -7,6 +7,9 @@
 ![image](https://github.com/user-attachments/assets/1371ec2a-ed66-45ed-9ab6-389240d3b7bb)
 4.docker pull nginx
 ![image](https://github.com/user-attachments/assets/c3456241-3a3d-4594-b23a-36d0a53c996b)
+5.docker pull hello-world
+![image](https://github.com/user-attachments/assets/8d785786-a4d0-441f-802a-0f86c60592dd)
+
 
 
 
