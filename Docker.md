@@ -20,6 +20,9 @@
 ![image](https://github.com/user-attachments/assets/aedb0ae8-934e-4bf6-b422-8bac9477cf1c)
 ![image](https://github.com/user-attachments/assets/e310d887-1ccc-4b80-b273-235d1bce0e9a)
 9.docker rm [container ID]
+10.docker pull docker/getting-started
+![image](https://github.com/user-attachments/assets/793a7beb-615b-48ff-8dbb-5ad4901383b5)
+
 
 
 
