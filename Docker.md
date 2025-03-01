@@ -13,6 +13,9 @@
 6.docker rmi nginx
 ![image](https://github.com/user-attachments/assets/bb819aad-ad7d-4024-ba05-8ad4107a6ae1)
 ![image](https://github.com/user-attachments/assets/973befc1-301c-47c9-ae0c-8199d18f9038)
+7.docker run hello-world
+![image](https://github.com/user-attachments/assets/27ffbdec-1f01-436d-b640-88d9b433757c)
+
 
 
 
