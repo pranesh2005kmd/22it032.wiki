@@ -24,6 +24,11 @@
 ![image](https://github.com/user-attachments/assets/793a7beb-615b-48ff-8dbb-5ad4901383b5)
 11.docker images
 ![image](https://github.com/user-attachments/assets/6e34f818-245d-46bd-bf03-b2e01b2e2dd5)
+12.docker image ls
+![image](https://github.com/user-attachments/assets/25806351-9895-4d10-ae72-7ff43a83b933)
+13.docker run docker/getting-started
+![image](https://github.com/user-attachments/assets/3780e936-271c-45db-9fb1-4a206192c3c4)
+
 
 
 
