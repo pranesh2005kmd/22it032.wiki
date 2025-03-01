@@ -32,6 +32,12 @@
 ![image](https://github.com/user-attachments/assets/c3da4475-7275-4044-be3e-b3a46841caf4)
 15.docker container ps
 ![image](https://github.com/user-attachments/assets/bb53ad35-53d3-4488-beaf-69905c5b95ed)
+16.docker run -d -p 32:80 docker/getting-started
+-p host_port:container_port
+-p 32:80
+![image](https://github.com/user-attachments/assets/e0fbde64-7367-4f20-9918-154b44640ab4)
+![image](https://github.com/user-attachments/assets/136eff06-d66e-48be-9d57-0660df2d1af3)
+
 
 
 
