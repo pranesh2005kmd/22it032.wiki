@@ -19,6 +19,8 @@
 ![image](https://github.com/user-attachments/assets/e0038c6d-7704-4266-be84-c08a0e83782e)
 ![image](https://github.com/user-attachments/assets/aedb0ae8-934e-4bf6-b422-8bac9477cf1c)
 ![image](https://github.com/user-attachments/assets/e310d887-1ccc-4b80-b273-235d1bce0e9a)
+9.docker rm [container ID]
+
 
 
 
