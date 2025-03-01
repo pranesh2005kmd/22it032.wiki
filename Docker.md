@@ -28,6 +28,13 @@
 ![image](https://github.com/user-attachments/assets/25806351-9895-4d10-ae72-7ff43a83b933)
 13.docker run docker/getting-started
 ![image](https://github.com/user-attachments/assets/3780e936-271c-45db-9fb1-4a206192c3c4)
+14.docker run -d docker/getting-started
+![image](https://github.com/user-attachments/assets/c3da4475-7275-4044-be3e-b3a46841caf4)
+15.docker container ps
+![image](https://github.com/user-attachments/assets/bb53ad35-53d3-4488-beaf-69905c5b95ed)
+
+
+
 
 
 
