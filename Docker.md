@@ -5,5 +5,8 @@
 ![image](https://github.com/user-attachments/assets/56dacfe0-aac2-45a0-bc7a-db10a6d5d09b)
 3.cmd Docker images
 ![image](https://github.com/user-attachments/assets/1371ec2a-ed66-45ed-9ab6-389240d3b7bb)
+4.docker pull nginx
+![image](https://github.com/user-attachments/assets/c3456241-3a3d-4594-b23a-36d0a53c996b)
+
 
 
