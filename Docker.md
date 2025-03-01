@@ -15,6 +15,11 @@
 ![image](https://github.com/user-attachments/assets/973befc1-301c-47c9-ae0c-8199d18f9038)
 7.docker run hello-world
 ![image](https://github.com/user-attachments/assets/27ffbdec-1f01-436d-b640-88d9b433757c)
+8.docker container ls/ps-a
+![image](https://github.com/user-attachments/assets/e0038c6d-7704-4266-be84-c08a0e83782e)
+
+
+
 
 
 
