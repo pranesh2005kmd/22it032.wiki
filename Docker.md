@@ -10,6 +10,10 @@
 5.docker pull hello-world
 ![image](https://github.com/user-attachments/assets/8d785786-a4d0-441f-802a-0f86c60592dd)
 ![image](https://github.com/user-attachments/assets/4eb6093a-65e5-45eb-becf-b6ebb562c183)
+6.docker rmi nginx
+![image](https://github.com/user-attachments/assets/bb819aad-ad7d-4024-ba05-8ad4107a6ae1)
+![image](https://github.com/user-attachments/assets/973befc1-301c-47c9-ae0c-8199d18f9038)
+
 
 
 
