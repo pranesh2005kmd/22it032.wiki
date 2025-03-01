@@ -36,6 +36,7 @@
 -p host_port:container_port
 -p 32:80
 ![image](https://github.com/user-attachments/assets/e0fbde64-7367-4f20-9918-154b44640ab4)
+local host:32
 ![image](https://github.com/user-attachments/assets/136eff06-d66e-48be-9d57-0660df2d1af3)
 
 
